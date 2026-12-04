@@ -71,7 +71,7 @@ My projects are grouped into three areas: **FP&A**, **Data Analysis** and **AI A
 
 **Used in my projects:** n8n (self-hosted in Docker on Kubuntu Linux), Gemini API, Google Sheets / Gmail / Drive APIs with OAuth2, Airtable, Telegram Bot API, JavaScript in n8n Code nodes, Python with requests and BeautifulSoup.
 
-**Learning next:** PostgreSQL in workflows, RAG chatbots, FastAPI.
+**Learning next:** PostgreSQL in workflows, permanent vector databases (pgvector, Qdrant), FastAPI.
 
 ---
 
@@ -207,6 +207,23 @@ A contact form for a bookkeeping business. AI scores every lead as hot, warm or 
 
 [![View Project](https://img.shields.io/badge/View_CRM_Automation-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/crm-lead-automation)
 
+---
+
+### 💬 AI Website Chatbot (RAG)
+
+**n8n | Gemini | Google Drive | Vector Store | HTML widget**
+
+A chatbot for a bookkeeping company's website. It answers only from the company's own FAQ file (prices, services, hours, documents needed). If the answer is not in the file, it does not guess. It sends the customer to the company email.
+
+- two workflows: one loads the FAQ from Google Drive into a vector store, one answers chat messages
+- AI Agent with memory (remembers the last 5 messages) and a search tool over the company information
+- tested with 8 questions, including memory, off-topic and "not in the document" cases: **8 / 8 correct**
+- chat bubble on a demo website with the `@n8n/chat` widget
+
+`n8n` `Gemini API` `RAG` `Embeddings` `Google Drive API` `HTML`
+
+[![View Project](https://img.shields.io/badge/View_AI_Chatbot-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/AI-Chatbot-RAG)
+
 [![Explore Projects](https://img.shields.io/badge/Explore_Repositories-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock?tab=repositories)
 
 ---
@@ -217,11 +234,10 @@ A contact form for a bookkeeping business. AI scores every lead as hot, warm or 
 
 *This diagram shows the direction I am working toward. Not every part is built yet.*
 
-**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts.
+**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites.
 
 **Next projects:**
 
-- AI chatbot that answers from a company's own documents (RAG)
 - lead enrichment
 - invoice tracking with payment reminders
 - weekly automatic report
