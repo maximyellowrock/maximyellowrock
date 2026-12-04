@@ -8,11 +8,9 @@
 
 ### Financial Analytics | Business Intelligence | Process Automation
 
-Economics graduate with a background in accounting, financial reporting and business data analysis.
+Economics graduate with an accounting background. I build financial models, SQL and Power BI reports, and automation workflows that remove manual work from finance and admin tasks.
 
-I combine **financial knowledge, data analytics and automation** to transform complex business data into reliable reporting, actionable insights and more efficient workflows.
-
-Currently expanding my capabilities in **AI automation, Python-based data processing, APIs and intelligent business systems**.
+My projects are grouped into three areas: **FP&A**, **Data Analysis** and **AI Automation**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxim-irinov-453854176/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f0aedebaeede5c1c)
@@ -24,18 +22,16 @@ Currently expanding my capabilities in **AI automation, Python-based data proces
 
 ## 💼 Professional Focus
 
-My work connects three complementary areas:
-
-| Financial Analytics | Business Intelligence | Business Automation |
+| FP&A | Data Analysis | AI Automation |
 |---|---|---|
-| Financial Modelling | SQL Data Analysis | Excel & Power Query Automation |
-| FP&A and Forecasting | Power BI Dashboards | Python Data Processing |
-| P&L and Cash Flow | Data Cleaning & ETL | n8n Workflows |
-| Budget vs Actual | Data Modelling | REST APIs & Webhooks |
-| Variance Analysis | KPI Reporting | Database Integration |
-| Financial Reconciliation | Business Insights | Workflow Optimisation |
+| Financial Modelling | SQL Data Analysis | n8n Workflows |
+| Forecasting and Scenarios | Power BI Dashboards | AI Document Reading (OCR) |
+| Budget vs Actual | Data Cleaning & ETL | Web Scraping with Python |
+| Variance Analysis | Star Schema Modelling | CRM and Lead Automation |
+| P&L and Cash Flow | KPI Reporting | APIs and Webhooks |
+| Reconciliation | Python (pandas) | Telegram / Gmail Alerts |
 
-**My objective:** Help businesses reduce manual reporting, improve data accuracy, understand financial performance and make better decisions.
+**What I want to do:** take the repetitive part of reporting and admin work off people's desks, and give managers numbers they can trust.
 
 ---
 
@@ -52,7 +48,7 @@ My work connects three complementary areas:
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-**Core tools:** SQL Server, Python, pandas, NumPy, Power BI, DAX, Power Query, Excel, Matplotlib and Plotly.
+**Tools I use:** SQL Server, Python, pandas, NumPy, Power BI, DAX, Power Query, Excel.
 
 ### Financial Analytics & Modelling
 
@@ -65,141 +61,173 @@ My work connects three complementary areas:
 ### Automation & Data Engineering
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=airtable&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Currently developing:** n8n, PostgreSQL, Docker, REST APIs, webhooks, JSON processing, OCR, FastAPI and LLM-assisted workflows.
+**Used in my projects:** n8n (self-hosted in Docker on Kubuntu Linux), Gemini API, Google Sheets / Gmail / Drive APIs with OAuth2, Airtable, Telegram Bot API, JavaScript in n8n Code nodes, Python with requests and BeautifulSoup.
+
+**Learning next:** PostgreSQL in workflows, RAG chatbots, FastAPI.
 
 ---
 
-## ⭐ Featured Portfolio Projects
+## ⭐ Portfolio Projects
 
 ![Featured projects portfolio overview](assets/featured-projects.png)
 
-### 🏦 01. Bank Branch Reporting Automation
+## 📊 FP&A
 
-**Financial Reporting | Excel | Power Query | Automation**
+### 🏦 Bank Branch Reporting Automation
 
-A banking-oriented financial reporting and automation portfolio project focused on transforming source data into structured, repeatable and analysis-ready reports.
+**Excel | Power Query | Financial Reporting**
 
-**Key focus areas:**
-- Data extraction and transformation
-- Financial reporting workflows
-- Automated data preparation
-- Consistent reporting structures
-- Reducing repetitive manual processing
-- Supporting financial analysis and management reporting
+Turns raw branch data into the same report structure every month with Power Query, instead of copying and pasting by hand.
 
-**Business value:** Demonstrating how repeatable reporting workflows can reduce manual effort, improve consistency and support timely decision-making.
+- data extraction and transformation in Power Query
+- fixed report layout that refreshes with new data
+- less manual work and fewer copy-paste errors
 
-**Technologies:** `Excel` `Power Query` `Financial Reporting` `Automation`
+`Excel` `Power Query` `Financial Reporting`
 
 [![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/Bank-Branch-Reporting-Automation)
 
 ---
 
-### 📊 02. Three-Statement Financial Model & Forecasting
+### 📊 Three-Statement Financial Model & Forecasting
 
-**Excel | FP&A | Financial Modelling | Forecasting**
+**Excel | FP&A | Financial Modelling**
 
-An integrated financial modelling project connecting the Income Statement, Balance Sheet and Cash Flow Statement.
+Income Statement, Balance Sheet and Cash Flow Statement linked together, with a five-year forecast.
 
-**Key features:**
-- Five-year financial forecasts (2027E–2031E)
+- forecast for 2027E–2031E
 - Base, Upside and Downside scenarios
-- Revenue and profitability forecasting
-- Working capital analysis
-- Financial ratios and KPIs
-- Monthly budget and forecasting
-- Actual vs Budget variance analysis
-- Automated financial integrity checks
-- Management insights and recommendations
+- working capital, ratios and KPIs
+- monthly budget and Actual vs Budget variance
+- integrity checks (for example, the balance sheet must balance)
 
-**Business value:** Supporting financial planning, scenario evaluation, profitability analysis and informed financial decision-making.
-
-**Technologies:** `Excel` `FP&A` `Forecasting` `Financial Modelling`
+`Excel` `FP&A` `Forecasting` `Financial Modelling`
 
 [![View Project](https://img.shields.io/badge/View_Financial_Model-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/Finance-Model-Forecast-Excel)
 
 ---
 
-### 💰 03. Finance Analytics Dashboard
+## 📈 Data Analysis
 
-**SQL Server | Power BI | Financial Analytics**
+### 💰 Finance Analytics Dashboard
 
-An end-to-end financial analytics project using SQL Server for data transformation and Power BI for interactive management reporting.
+**SQL Server | Power BI | ETL**
 
-**Key features:**
-- Bronze, Silver and Gold ETL architecture
-- Data cleaning and validation
-- Dimensional data modelling
-- Financial KPI calculations
-- Revenue and profitability reporting
-- Accounts Receivable and Payable analysis
-- Budget variance reporting
-- Cash position monitoring
-- Interactive Power BI dashboards
+A finance team keeps payables, receivables, budget, expense claims and the general ledger in five separate Excel files. I combined them in SQL Server (Bronze → Silver → Gold layers) and built a Power BI dashboard on top.
 
-**Business value:** Transforming accounting and operational data into reliable financial intelligence for management reporting.
+**What the data showed:**
+- net position of **$931K** (receivables $2.28M vs payables $1.35M)
+- the company collects in **45 days** but pays in **30 days**, a 15-day cash gap
+- all receivables come from **one customer**, a high concentration risk
+- spending is only **1.46%** away from budget
 
-**Technologies:** `SQL Server` `Power BI` `ETL` `DAX`
+`SQL Server` `Power BI` `DAX` `ETL`
 
 [![View Project](https://img.shields.io/badge/View_Finance_Dashboard-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/finance-analytics-dashboard)
 
 ---
 
-### 📈 04. Sales Analytics Dashboard
+### 📈 Sales Analytics Dashboard
 
-**SQL Server | Power BI | Business Intelligence**
+**Python | SQL Server | Power BI**
 
-A sales analytics project transforming raw transactional data into a structured analytical model and interactive dashboard.
+The question: the company sells a lot, so why is profit low? Python ETL, a star schema in SQL Server and a Power BI dashboard, built on 9,994 order lines.
 
-**Key features:**
-- Data profiling and validation
-- SQL-based data transformation
-- Star-schema data modelling
-- Customer and product analysis
-- Revenue and profitability metrics
-- Sales performance reporting
-- Interactive business intelligence
+**What the data showed:**
+- Furniture is 32% of sales but only 6% of profit
+- Tables lost $17.7K and Bookcases $3.5K
+- discounts over 40% give a **-77% margin**
+- September, November and December bring 43% of yearly sales
 
-**Business value:** Helping businesses identify sales trends, monitor performance and support data-driven decisions.
+I also had to fix mixed date formats in the source data before loading it.
 
-**Technologies:** `SQL Server` `Power BI` `ETL` `Data Modelling`
+`Python` `SQL Server` `Power BI` `Star Schema`
+
+[![View Project](https://img.shields.io/badge/View_Sales_Dashboard-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/Sales-Analytics-Project)
+
+---
+
+## 🤖 AI Automation
+
+All automation projects were built and tested on **Kubuntu Linux**. n8n runs in a **Docker** container.
+
+### 🧾 Receipt OCR to Google Sheets
+
+**n8n | Gemini | Google Sheets**
+
+Upload a receipt photo or PDF. Gemini reads it, a Code node cleans the answer, and a new row appears in Google Sheets with vendor, date, net, VAT, total, currency and payment method.
+
+- tested on 5 UK receipts: **35 / 35 fields correct** against an answer key
+- handles zero-rated VAT (supermarket food) without adding 20% by mistake
+- missing values return `null` instead of a guess
+- retry on API errors (503)
+
+`n8n` `Gemini API` `Google Sheets` `OCR`
+
+[![View Project](https://img.shields.io/badge/View_Receipt_OCR-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/receipt-ocr-automation)
+
+---
+
+### 🕷️ Price Monitor Scraper
+
+**Python | BeautifulSoup | pandas**
+
+Collects 1,000 products from 50 pages, saves them as dated CSV and Excel files, and compares two runs to report price changes, new products and removed products.
+
+- pagination over 50 pages
+- price change report in £ and %
+- tested by changing 3 prices and removing 1 product by hand: all changes were found
+
+`Python` `requests` `BeautifulSoup` `pandas`
+
+[![View Project](https://img.shields.io/badge/View_Price_Monitor-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/price-monitor-scraper)
+
+---
+
+### 📇 CRM Lead Automation
+
+**n8n | Gemini | Airtable | Gmail | Telegram**
+
+A contact form for a bookkeeping business. AI scores every lead as hot, warm or cold, saves it in Airtable, sends an automatic reply by Gmail, and sends a Telegram alert to the owner only for hot leads.
+
+- AI returns structured JSON (score, summary, reason)
+- Airtable single-select field blocks wrong score values
+- IF node routes hot leads to Telegram
+- tested with hot, warm and cold (spam) messages
+
+`n8n` `Gemini API` `Airtable` `Gmail API` `Telegram Bot API`
+
+[![View Project](https://img.shields.io/badge/View_CRM_Automation-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/crm-lead-automation)
 
 [![Explore Projects](https://img.shields.io/badge/Explore_Repositories-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock?tab=repositories)
 
 ---
 
-## ⚡ AI & Business Automation
+## ⚡ Where the Automation Work Is Going
 
 ![AI automation architecture — five connected stages](assets/automation-architecture.png)
 
-*Reference architecture illustrating my longer-term development direction. Not all components have been implemented or deployed.*
+*This diagram shows the direction I am working toward. Not every part is built yet.*
 
-My automation work focuses on connecting business data, applications and reporting systems into efficient, repeatable workflows.
+**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts.
 
-### Current Practical Learning
+**Next projects:**
 
-- Building n8n workflows
-- Working with REST APIs and webhooks
-- JSON data extraction and transformation
-- Integrating PostgreSQL databases
-- Python-based data processing
-- Docker-based local development
-- Conditional logic and workflow execution
-- Data validation and automated reporting
-
-### Development Roadmap
-
-- Web scraping and OCR document processing
-- Python and FastAPI services
-- Error handling, logging and retries
-- Workflow security and reliability
-- LLM-assisted document processing
-- AI agents and intelligent automation
-- More advanced end-to-end data pipelines
+- AI chatbot that answers from a company's own documents (RAG)
+- lead enrichment
+- invoice tracking with payment reminders
+- weekly automatic report
+- bank reconciliation
+- appointment booking automation
+- social media content automation
 
 ---
 
@@ -207,11 +235,9 @@ My automation work focuses on connecting business data, applications and reporti
 
 ![AI Automation Lab roadmap](assets/automation-lab.png)
 
-My long-term goal is to develop integrated business systems combining:
+The idea behind all of this:
 
-**Data Sources → Data Processing → Analytics → Business Reporting → Intelligent Automation**
-
-Potential applications include:
+**Data Sources → Data Processing → Analytics → Business Reporting → Automation**
 
 | Finance | Operations | Data Processing |
 |---|---|---|
@@ -220,28 +246,6 @@ Potential applications include:
 | Reconciliation workflows | Scheduled reporting | OCR processing |
 | Management reporting | Notifications | Database updates |
 | Forecasting support | Process automation | Data validation |
-
-*These are areas of development and planned applications, not a claim that every system has already been delivered.*
-
----
-
-## 🚀 Current Development Priorities
-
-**1. Financial Reporting & Analytics**
-
-Strengthening financial modelling, FP&A, financial reconciliation, forecasting and automated reporting.
-
-**2. Business Intelligence**
-
-Building reliable SQL data pipelines, Power BI dashboards and decision-ready analytical solutions.
-
-**3. Automation Engineering**
-
-Developing practical n8n, Python, PostgreSQL, Docker and API-based workflows.
-
-**4. Intelligent Business Systems**
-
-Working toward combining analytics, reporting automation and AI-assisted processes into scalable business solutions.
 
 ---
 
@@ -283,9 +287,9 @@ Working toward combining analytics, reporting automation and AI-assisted process
 
 I'm interested in opportunities involving:
 
-**Financial Analytics · FP&A · Business Intelligence · Data Analysis · Reporting Automation · Business Process Automation**
+**FP&A · Financial Analytics · Data Analysis · Business Intelligence · AI Automation**
 
-I also provide freelance services in financial modelling, Excel reporting, data analysis and business intelligence.
+I also take freelance work in financial modelling, Excel reporting, Power BI dashboards and n8n / AI automation.
 
 <div align="center">
 
@@ -297,6 +301,6 @@ I also provide freelance services in financial modelling, Excel reporting, data 
 
 ![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=maximyellowrock.maximyellowrock)
 
-**Turning financial and business data into insights, reliable reporting and intelligent automation.**
+**Finance background. Data skills. Automation that saves real hours.**
 
 </div>
