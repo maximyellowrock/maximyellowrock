@@ -277,17 +277,6 @@ Start with a sheet that has only company names and websites. The workflow visits
 
 ---
 
-## 🔥 GitHub Streak & Statistics
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=maximyellowrock&theme=tokyonight&hide_border=true)
-
-![Maxim's GitHub statistics](https://raw.githubusercontent.com/maximyellowrock/maximyellowrock/refs/heads/main/images/userstats.svg?v=3)
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
