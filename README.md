@@ -255,22 +255,6 @@ Start with a sheet that has only company names and websites. The workflow visits
 
 ---
 
-## 🤖 AI Automation Lab
-
-The idea behind all of this:
-
-**Data Sources → Data Processing → Analytics → Business Reporting → Automation**
-
-| Finance | Operations | Data Processing |
-|---|---|---|
-| Financial report preparation | Workflow orchestration | Data extraction |
-| Invoice processing | API integrations | Data cleaning |
-| Reconciliation workflows | Scheduled reporting | OCR processing |
-| Management reporting | Notifications | Database updates |
-| Forecasting support | Process automation | Data validation |
-
----
-
 ## 📊 Languages in My Public Repositories
 
 <div align="center">
