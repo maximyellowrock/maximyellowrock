@@ -224,6 +224,23 @@ A chatbot for a bookkeeping company's website. It answers only from the company'
 
 [![View Project](https://img.shields.io/badge/View_AI_Chatbot-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/AI-Chatbot-RAG)
 
+---
+
+### 🔎 AI Lead Enrichment
+
+**n8n | Gemini | Google Sheets | JavaScript**
+
+Start with a sheet that has only company names and websites. The workflow visits each website, reads it with AI, and fills in industry, location, services, company size, a short summary and a fit score for the business.
+
+- HTML is cleaned in a Code node before the AI (max 5,000 characters, fewer tokens)
+- websites that do not open are marked `site not reachable` and the AI is skipped, so nothing is invented
+- updates the same row (matched by `row_number`), so running it again does not create duplicates
+- tested on 5 real UK food businesses: the small independent company scored **high**, the 4 large chains scored **low**
+
+`n8n` `Gemini API` `Google Sheets API` `HTTP Request` `JavaScript`
+
+[![View Project](https://img.shields.io/badge/View_Lead_Enrichment-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/lead-enrichment-automation)
+
 [![Explore Projects](https://img.shields.io/badge/Explore_Repositories-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock?tab=repositories)
 
 ---
@@ -234,11 +251,10 @@ A chatbot for a bookkeeping company's website. It answers only from the company'
 
 *This diagram shows the direction I am working toward. Not every part is built yet.*
 
-**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites.
+**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites, AI lead enrichment.
 
 **Next projects:**
 
-- lead enrichment
 - invoice tracking with payment reminders
 - weekly automatic report
 - bank reconciliation
