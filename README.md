@@ -292,10 +292,4 @@ I also take freelance work in financial modelling, Excel reporting, Power BI das
 [![Upwork](https://img.shields.io/badge/Upwork-Freelance_Services-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f0aedebaeede5c1c)
 [![Fiverr](https://img.shields.io/badge/Fiverr-Explore_My_Gigs-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/pardus263)
 
-### 👀 Profile Visitors
-
-![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=maximyellowrock.maximyellowrock)
-
-**Finance background. Data skills. Automation that saves real hours.**
-
 </div>
