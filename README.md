@@ -37,8 +37,6 @@ My projects are grouped into three areas: **FP&A**, **Data Analysis** and **AI A
 
 ## 🧰 Technology Stack
 
-![Technology stack — analytics, Python, automation and engineering](assets/technology-stack.png)
-
 ### Data Analytics & Business Intelligence
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -76,8 +74,6 @@ My projects are grouped into three areas: **FP&A**, **Data Analysis** and **AI A
 ---
 
 ## ⭐ Portfolio Projects
-
-![Featured projects portfolio overview](assets/featured-projects.png)
 
 ## 📊 FP&A
 
@@ -247,10 +243,6 @@ Start with a sheet that has only company names and websites. The workflow visits
 
 ## ⚡ Where the Automation Work Is Going
 
-![AI automation architecture — five connected stages](assets/automation-architecture.png)
-
-*This diagram shows the direction I am working toward. Not every part is built yet.*
-
 **Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites, AI lead enrichment.
 
 **Next projects:**
@@ -264,8 +256,6 @@ Start with a sheet that has only company names and websites. The workflow visits
 ---
 
 ## 🤖 AI Automation Lab
-
-![AI Automation Lab roadmap](assets/automation-lab.png)
 
 The idea behind all of this:
 
