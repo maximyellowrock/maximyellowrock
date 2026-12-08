@@ -77,6 +77,26 @@ My projects are grouped into three areas: **FP&A**, **Data Analysis** and **AI A
 
 ## 📊 FP&A
 
+### 🧮 FP&A AI Automation
+
+**n8n | Python | Gemini | Google Sheets | Gmail | Telegram**
+
+Month-end finance work for a fictional UK wholesaler, automated in six modules. Python calculates and tests the numbers. AI only reads documents and writes text.
+
+- **AR:** aging table, reminder emails by tone (friendly, firm, final) with a 7-day cooldown, credit limit alert
+- **AP:** Gemini reads PDF invoices; checks for totals that do not add up, duplicates, new suppliers and the £5,000 approval limit
+- **Bank reconciliation:** 49 bank lines matched in 4 passes, difference **£0.00**
+- **13-week cash forecast:** finds the week cash falls below the £25,000 buffer
+- **Budget vs Actual** with a P&L summary
+- **Weekly management report:** Gemini writes the commentary from tested KPIs, Gmail sends it every Monday
+- every module checked against an answer key: **46 / 46 Python tests passed**
+
+`n8n` `Python` `pandas` `Gemini API` `Google Sheets API` `Gmail API`
+
+[![View Project](https://img.shields.io/badge/View_FP%26A_Automation-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/maximyellowrock/fpa-ai-automation)
+
+---
+
 ### 🏦 Bank Branch Reporting Automation
 
 **Excel | Power Query | Financial Reporting**
@@ -243,15 +263,12 @@ Start with a sheet that has only company names and websites. The workflow visits
 
 ## ⚡ Where the Automation Work Is Going
 
-**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites, AI lead enrichment.
+**Built so far:** AI document reading, web scraping, lead scoring with CRM and alerts, a RAG chatbot for websites, AI lead enrichment, and a full FP&A automation (AR, AP, bank reconciliation, cash forecast, budget vs actual, weekly report).
 
 **Next projects:**
 
-- invoice tracking with payment reminders
-- weekly automatic report
-- bank reconciliation
-- appointment booking automation
-- social media content automation
+- Power BI dashboard on the FP&A automation results
+- running the Python finance modules through a REST API (FastAPI) with scheduled runs
 
 ---
 
